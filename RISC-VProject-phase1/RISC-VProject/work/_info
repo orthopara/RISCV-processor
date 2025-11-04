@@ -1,0 +1,448 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+valu
+Z0 !s110 1760998095
+!i10b 1
+!s100 ]hX5WJi6`eOC_m]R]VNN?1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+InL2]GCCnb_WQ:L4<MlDZ22
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/Patron/Desktop/RISC-VProject
+w1760919821
+8C:/Users/Patron/Desktop/RISC-VProject/alu.v
+FC:/Users/Patron/Desktop/RISC-VProject/alu.v
+!i122 116
+L0 8 92
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1760998095.000000
+!s107 C:/Users/Patron/Desktop/RISC-VProject/alu.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/alu.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+valu_cntrl
+R0
+!i10b 1
+!s100 jm<JV<ljZSmZP0XP9Bf4N2
+R1
+IILWPQgi:ZI18lhAmz4keW3
+R2
+R3
+w1760939803
+8C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v
+FC:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v
+!i122 115
+L0 1 45
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v|
+!i113 1
+R6
+R7
+valu_cntrl_tb
+R0
+!i10b 1
+!s100 kN[88e`Tdl9fa0^HchGTI3
+R1
+IjZ>C;FMnijAnAXlaC1S1E1
+R2
+R3
+w1760940776
+8C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v
+!i122 121
+L0 4 139
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v|
+!i113 1
+R6
+R7
+valu_tb
+R0
+!i10b 1
+!s100 d1bQZ[I8LPT;nNLBjdb1M0
+R1
+I7FfUG<PWiU<l[b7bkP1?S1
+R2
+R3
+w1760922736
+Z8 8C:/Users/Patron/Desktop/RISC-VProject/alu_tb.v
+Z9 FC:/Users/Patron/Desktop/RISC-VProject/alu_tb.v
+!i122 119
+Z10 L0 4 117
+R4
+r1
+!s85 0
+31
+R5
+Z11 !s107 C:/Users/Patron/Desktop/RISC-VProject/alu_tb.v|
+Z12 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/alu_tb.v|
+!i113 1
+R6
+R7
+valu_tb_random
+!s110 1760922700
+!i10b 1
+!s100 FIla`LQIzI`k;z6f]En9:2
+R1
+Ii]<7oO1PISaSJz[R807@B0
+R2
+R3
+w1760922612
+R8
+R9
+!i122 84
+R10
+R4
+r1
+!s85 0
+31
+!s108 1760922699.000000
+R11
+R12
+!i113 1
+R6
+R7
+vbranch_logic
+R0
+!i10b 1
+!s100 iX6SmBa:knWLX^^A5M89W2
+R1
+IM8cX^TWIAMZH?@UliSZNg2
+R2
+R3
+w1760857022
+8C:/Users/Patron/Desktop/RISC-VProject/branch_logic.v
+FC:/Users/Patron/Desktop/RISC-VProject/branch_logic.v
+!i122 113
+L0 1 22
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/branch_logic.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/branch_logic.v|
+!i113 1
+R6
+R7
+vbranch_logic_tb
+R0
+!i10b 1
+!s100 1GV7eiN>Bdk=VFTI4IkWL0
+R1
+IE8`74]Bc2fZmEiDno9@Ba2
+R2
+R3
+w1760853391
+8C:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v
+!i122 114
+L0 4 100
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v|
+!i113 1
+R6
+R7
+vctrl_unit
+Z13 !s110 1760998094
+!i10b 1
+!s100 6:jS:FXzVgILUS<`CS0580
+R1
+I>kB5lIBgZEiRlOKQ?WaAI2
+R2
+R3
+w1760995486
+8C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v
+FC:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v
+!i122 109
+L0 1 49
+R4
+r1
+!s85 0
+31
+Z14 !s108 1760998094.000000
+!s107 C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v|
+!i113 1
+R6
+R7
+vctrl_unit_tb
+R13
+!i10b 1
+!s100 EjC[0fPU5Uc7G>d?XQi^83
+R1
+I;eh7i_QN`zehdlcM2WL_<0
+R2
+R3
+w1760836521
+8C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v
+!i122 111
+L0 4 161
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v|
+!i113 1
+R6
+R7
+vhart
+R0
+!i10b 1
+!s100 2OG<_DoOj;UjXA^`nW2RA3
+R1
+I]2`1D54n_MPhOC^44CRo30
+R2
+R3
+w1760997256
+8C:/Users/Patron/Desktop/RISC-VProject/hart.v
+FC:/Users/Patron/Desktop/RISC-VProject/hart.v
+!i122 120
+L0 1 345
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/hart.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/hart.v|
+!i113 1
+R6
+R7
+vhart_tb
+Z15 !s110 1760998096
+!i10b 1
+!s100 @Uh0SeiSk]i9z3U[1<6fX1
+R1
+I[BQRNU;hDoo:jH[fWVKkT0
+R2
+R3
+w1760943412
+8C:/Users/Patron/Desktop/RISC-VProject/tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/tb.v
+!i122 124
+L0 1 129
+R4
+r1
+!s85 0
+31
+Z16 !s108 1760998096.000000
+!s107 C:/Users/Patron/Desktop/RISC-VProject/tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/tb.v|
+!i113 1
+R6
+R7
+vimm
+R15
+!i10b 1
+!s100 h6IHd97JPk5ClMERS6[JE1
+R1
+IPJo44=DezM?JFQl1gVIk[0
+R2
+R3
+w1759640452
+8C:/Users/Patron/Desktop/RISC-VProject/imm.v
+FC:/Users/Patron/Desktop/RISC-VProject/imm.v
+!i122 123
+L0 8 27
+R4
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/Patron/Desktop/RISC-VProject/imm.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/imm.v|
+!i113 1
+R6
+R7
+vinstruction_dec
+R13
+!i10b 1
+!s100 k`f3]XjSOoUnTLE3fjiA21
+R1
+I[MKUk87<[bD;JTOCO2ee^0
+R2
+R3
+w1760902100
+8C:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v
+FC:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v
+!i122 110
+L0 1 14
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v|
+!i113 1
+R6
+R7
+vinstruction_dec_tb
+R0
+!i10b 1
+!s100 mM^WTe5J@ERzDK8fc@Wff1
+R1
+IRaSBaYiZMGXhY:jJYbG2@0
+R2
+R3
+w1760838126
+8C:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v
+!i122 112
+L0 4 92
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v|
+!i113 1
+R6
+R7
+vpc
+R13
+!i10b 1
+!s100 OANTVz_zH9cH>flUC:L>50
+R1
+I17TYGOENfZIXl[Bg_>cg52
+R2
+R3
+w1760945271
+8C:/Users/Patron/Desktop/RISC-VProject/pc.v
+FC:/Users/Patron/Desktop/RISC-VProject/pc.v
+!i122 107
+L0 1 28
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Patron/Desktop/RISC-VProject/pc.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/pc.v|
+!i113 1
+R6
+R7
+vpc_tb
+R13
+!i10b 1
+!s100 C6bX@RGM1:Z`EanM`SF2a0
+R1
+IQ;zY`:3C`^la2R=TB?aU=0
+R2
+R3
+w1760336377
+8C:/Users/Patron/Desktop/RISC-VProject/pc_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/pc_tb.v
+!i122 108
+L0 4 75
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Patron/Desktop/RISC-VProject/pc_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/pc_tb.v|
+!i113 1
+R6
+R7
+vrf
+R15
+!i10b 1
+!s100 VH7FLThlX;ecknFj>DY]g3
+R1
+IPEL>`DmQDERoBeb6Uf=dB3
+R2
+R3
+w1759859611
+8C:/Users/Patron/Desktop/RISC-VProject/rf.v
+FC:/Users/Patron/Desktop/RISC-VProject/rf.v
+!i122 122
+L0 12 60
+R4
+r1
+!s85 0
+31
+R16
+!s107 C:/Users/Patron/Desktop/RISC-VProject/rf.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/rf.v|
+!i113 1
+R6
+R7
+vzero_sign_extend
+R0
+!i10b 1
+!s100 _ncdmPnNZg>@P9hhHU5331
+R1
+IILbiHFhi=j:Y?IBj[I1Tj3
+R2
+R3
+w1760907791
+8C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v
+FC:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v
+!i122 117
+L0 1 19
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v|
+!i113 1
+R6
+R7
+vzero_sign_extend_tb
+R0
+!i10b 1
+!s100 :dGaE@I]zFiPX4Ad=co:k1
+R1
+Ik]llkeddHFz<dGMPNZ:2d2
+R2
+R3
+w1760908193
+8C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v
+FC:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v
+!i122 118
+L0 4 65
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v|
+!i113 1
+R6
+R7

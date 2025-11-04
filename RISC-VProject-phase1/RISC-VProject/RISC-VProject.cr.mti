@@ -1,0 +1,127 @@
+C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ctrl_unit_tb
+
+Top level modules:
+	ctrl_unit_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/alu.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/alu.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/instruction_dec_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module instruction_dec_tb
+
+Top level modules:
+	instruction_dec_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/ctrl_unit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ctrl_unit
+
+Top level modules:
+	ctrl_unit
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/hart.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/hart.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module hart
+
+Top level modules:
+	hart
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module zero_sign_extend
+
+Top level modules:
+	zero_sign_extend
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu_cntrl_tb
+
+Top level modules:
+	alu_cntrl_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/pc.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/pc.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module pc
+
+Top level modules:
+	pc
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/imm.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/imm.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module imm
+
+Top level modules:
+	imm
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/branch_logic.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/branch_logic.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module branch_logic
+
+Top level modules:
+	branch_logic
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/alu_cntrl.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu_cntrl
+
+Top level modules:
+	alu_cntrl
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/zero_sign_extend_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module zero_sign_extend_tb
+
+Top level modules:
+	zero_sign_extend_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/instruction_dec.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module instruction_dec
+
+Top level modules:
+	instruction_dec
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module hart_tb
+
+Top level modules:
+	hart_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/alu_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/alu_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu_tb
+
+Top level modules:
+	alu_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/rf.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/rf.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module rf
+
+Top level modules:
+	rf
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/branch_logic_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module branch_logic_tb
+
+Top level modules:
+	branch_logic_tb
+
+} {} {}} C:/Users/Patron/Desktop/RISC-VProject/pc_tb.v {1 {vlog -work work -stats=none C:/Users/Patron/Desktop/RISC-VProject/pc_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module pc_tb
+
+Top level modules:
+	pc_tb
+
+} {} {}}

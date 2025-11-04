@@ -1,0 +1,40 @@
+# Compile of pc.v was successful.
+# Compile of pc_tb.v was successful.
+# Compile of ctrl_unit.v was successful.
+# Compile of instruction_dec.v was successful.
+# Compile of ctrl_unit_tb.v was successful.
+# Compile of instruction_dec_tb.v was successful.
+# Compile of branch_logic.v was successful.
+# Compile of branch_logic_tb.v was successful.
+# Compile of alu_cntrl.v was successful.
+# Compile of alu.v was successful.
+# Compile of zero_sign_extend.v was successful.
+# Compile of zero_sign_extend_tb.v was successful.
+# Compile of alu_tb.v was successful.
+# Compile of hart.v was successful.
+# Compile of alu_cntrl_tb.v was successful.
+# Compile of rf.v was successful.
+# Compile of imm.v was successful.
+# Compile of tb.v was successful.
+# 18 compiles, 0 failed with no errors.
+vsim -gui work.hart_tb
+# vsim -gui work.hart_tb 
+# Start time: 17:08:32 on Oct 20,2025
+# Loading work.hart_tb
+# Loading work.hart
+# Loading work.pc
+# Loading work.instruction_dec
+# Loading work.imm
+# Loading work.ctrl_unit
+# Loading work.rf
+# Loading work.alu_cntrl
+# Loading work.alu
+# Loading work.branch_logic
+# Loading work.zero_sign_extend
+# ** Warning: (vsim-3008) [CNNODP] - Component name (rf) is not on a downward path.
+#    Time: 0 ps  Iteration: 0  Instance: /hart_tb File: C:/Users/Patron/Desktop/RISC-VProject/tb.v Line: 123
+# ** Error: (vsim-3043) Unresolved reference to 'rf' in dut.rf.
+#    Time: 0 ps  Iteration: 0  Instance: /hart_tb File: C:/Users/Patron/Desktop/RISC-VProject/tb.v Line: 123
+# Error loading design
+# End time: 17:08:33 on Oct 20,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 3
